@@ -1,0 +1,6 @@
+@UpsaMe_HostAddress = http://localhost:5143
+
+GET {{UpsaMe_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
