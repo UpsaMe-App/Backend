@@ -1,0 +1,44 @@
+# =====================
+# Variantes locales/coloquiales (BO / UPSA)
+# Usa normalización a minúsculas y sin tildes para comparar.
+# =====================
+
+# Insultos coloquiales
+boludo
+boluda
+boludos
+weon
+weona
+webon
+webona
+pelotudo
+pelotuda
+pelotud*s
+
+# Variantes fonéticas con “w”, “v”, “b”
+re:\b(h|g)?ue?v(o|a)n(es)?\b
+re:\b(p|b|v)elot(u|ú|u)do(s)?\b
+
+# Diminutivos/atenuados que igual rompen el tono
+tontito
+tontita
+sonso
+sonsito
+tarado
+taradito
+
+# Frases frecuentes en tono agresivo
+andate a la mierda
+dejate de joder
+no jodas
+
+# Evasión con números y símbolos
+re:\bp(u|v|#)t(a|@)s?\b
+re:\bp[\W_]*u[\W_]*t[\W_]*a\b
+
+# Promoción/trueque sospechoso fuera de las reglas (ajusta según tu política)
+re:\b(tarea|proyecto|examen)\s+resuelto(s)?\b
+re:\bventa\s+de\s+gu[ií]as?\b
+
+# Placeholders para que el equipo agregue casos reales
+# ej: apodos locales que resulten ofensivos en contexto

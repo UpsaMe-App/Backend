@@ -1,0 +1,63 @@
+[User]
+ - Id (PK)
+ - FullName
+ - InstitutionalEmail
+ - CareerId (FK)
+ - Semester
+ - Phone
+ - PhotoUrl
+ - AverageRating
+
+[Career]
+ - Id (PK)
+ - Name
+ - Slug
+
+[Skill]
+ - Id (PK)
+ - UserId (FK)
+ - SubjectName
+ - Average
+
+[Post]
+ - Id (PK)
+ - AuthorId (FK)
+ - CareerId (FK)
+ - Subject
+ - Topic
+ - Teacher
+ - State
+ - CreatedAt
+
+[ContactRequest]
+ - Id (PK)
+ - PostId (FK)
+ - HelperId (FK)
+ - State
+
+[ChatThread]
+ - Id (PK)
+ - PostId (FK)
+ - UserAId (FK)
+ - UserBId (FK)
+ - IsClosed
+
+[ChatMessage]
+ - Id (PK)
+ - ThreadId (FK)
+ - SenderId (FK)
+ - Body
+
+[Rating]
+ - Id (PK)
+ - RaterId (FK)
+ - TargetUserId (FK)
+ - Stars
+ - Comment
+
+[Notification]
+ - Id (PK)
+ - UserId (FK)
+ - Type
+ - PayloadJson
+ - IsRead

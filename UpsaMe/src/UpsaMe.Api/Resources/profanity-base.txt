@@ -1,0 +1,61 @@
+# =====================
+# Lista base (ES genérico)
+# Política:
+# - Términos fuertes “no necesarios” para un post académico
+# - Variantes “leet” y separadas por espacios
+# - Evitar meterte con identidades; si agregas insultos contra grupos protegidos, colócalos en una lista aparte y decide si bloqueas o sólo revisas manualmente
+# =====================
+
+# Palabrotas comunes (texto plano; usa normalización a minúsculas/acentos)
+cabron
+cabrón
+carajo
+cojones
+coño
+gilipollas
+hijodeputa
+hijo de puta
+joder
+mierda
+pendejo
+pelotudo
+puta
+puto
+put* # wildcard simple si prefieres post-procesar
+
+# Variantes con “leet” o separadores
+re:\bh(i|1)j(o|0)\s*de\s*p(u|v)ta\b
+re:\bp(u|v)ta(s)?\b
+re:\bput(a|o)s?\b
+re:\bp(e|3)nd(e|3)j(o|0)s?\b
+re:\bm(i|1)erd(a|4)s?\b
+
+# Frases agresivas
+vete a la mierda
+que te den
+maldito
+maldita
+malditos
+
+# Suavizadores (todavía inapropiados en tono académico)
+tonto
+idiota
+imbécil
+estúpido
+
+# Spam/timo (útil para moderación automática)
+re:\b(whats?app|wsp|telegram|tg)\s*\+?\d{7,15}\b
+re:\b(gana dinero|trabajo f[aá]cil|cr[eé]ditos? r[aá]pidos)\b
+
+# Publicidad de pago (no prohibida, pero marcar)
+vendo clases
+cobro por tarea
+hago tu tarea
+re:\bhago\s+tu\s+(tarea|trabajo|proyecto)\b
+
+# Evasión con separadores/puntos
+re:\bh\.?i\.?j\.?o\.?\s*d\.?e\.?\s*p\.?u\.?t\.?a\b
+re:\bp\.?u\.?t\.?a\b
+
+# Placeholders para ampliar
+# (agrega aquí nuevas palabras detectadas por moderación)
